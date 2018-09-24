@@ -54,4 +54,4 @@ Values of these variables should be edited:
 
 >second file
 
-(Note: When the header is set to True script ignores the first line on all input files except first one)
+(Note: When the header is set to True script ignores the first line on all input files except the first one)
