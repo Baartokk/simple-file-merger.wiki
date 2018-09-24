@@ -12,13 +12,11 @@ Values of these variables should be edited:
 
 **header** - to determine whether the merged files do or don't have header (True/False)
 
-# Example (header=False)
+# Example 1 (header=False)
 **file_01.txt**
 >this is
 
 >first file
-
->
 
 **file_02.txt**
 >merged with
@@ -34,9 +32,9 @@ Values of these variables should be edited:
 
 >second file
 
-(note the empty line at the end of file_01.txt - script **does not** break lines automatically an the end of each read file)
+(note: script **does not** break lines automatically at the end of each read file)
 
-# Example (header=True)
+# Example 2 (header=True)
 **file_01.txt**
 >this is
 
